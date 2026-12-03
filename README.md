@@ -1,10 +1,8 @@
 # SeokJin Hong (Kinetic27)&nbsp;<img src="https://github.com/Kinetic27/Kinetic27/blob/master/sans.gif" width="30" height="30%">
 
-Research Intern at **EMI Lab, Korea University**.
+I’m an **integrated M.S.–Ph.D. student** at **EMI Lab, Korea University**, interested in **long video understanding** and **video-language models**.
 
-My research interests center on **long video understanding**—how models capture temporal context and connect information across extended video sequences.
-
-My research background includes **efficient object detection** and **real-time high-resolution visual perception**. Building on this background, I am interested in making video understanding more effective and computationally efficient.
+Previously, I worked on **efficient object detection** and **real-time high-resolution perception**.
 
 ### Interests 🔭
 
