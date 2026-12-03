@@ -1,46 +1,58 @@
-# SeokJin Hong (Kinetic27)&nbsp;<img src="https://github.com/Kinetic27/Kinetic27/blob/master/sans.gif" width="30" height="30%">
+# Seok-Jin Hong · Kinetic27
 
-Research Intern at **EMI Lab, Korea University**, and a B.S. candidate in Artificial Intelligence at **Gachon University**.
+Research Intern at **EMI Lab, Korea University**.
 
-I am interested in **long video understanding** and **efficient visual perception**. My research background includes efficient object detection and real-time high-resolution perception systems.
+My research interests center on **long video understanding**—how models capture temporal context and connect information across extended video sequences.
 
-### Interests 🔭
+My previous work focused on **efficient object detection** and **real-time high-resolution visual perception**. Building on this background, I am interested in making video understanding more effective and computationally efficient.
 
-Long Video Understanding · Computer Vision · Efficient Object Detection · Real-Time High-Resolution Perception · Multimodal Perception
+### Research Interests
 
-### Tech Stack 🛠️
+- **Long Video Understanding** — long-range temporal dependencies and long-context video modeling
+- **Video-Language Models** — multimodal understanding and reasoning over videos
+- **Efficient Visual Perception** — efficient processing of high-resolution images and long video sequences
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-</p>
+### Publications & Research Projects
 
-My hands-on experience includes:
+**[Layer-Wise Query Selection to Eliminate Redundant Queries in DETR](https://doi.org/10.3390/app15147686)**  
+Seok-Jin Hong, Chan-Young Choi, Sang-Woong Lee · **Co-first author**  
+*Applied Sciences*, 2025  
+[Code](https://github.com/Kinetic27/SQ-DETR)
 
-* training and evaluating object detectors with **PyTorch**, **YOLO**, and **DETR-style** architectures
-* optimizing high-resolution / small-object detection pipelines with **OpenCV**, **TensorRT-FP16**, and GPU workflows
-* building Android perception prototypes with **Kotlin**, **CameraX**, **TFLite/LiteRT**, TTS, and haptic feedback
-* running experiments on Linux workstations with Git, SSH, Jupyter, and CUDA-based tooling
+**Asynchronous Slicing Accelerated Pipeline for Real-time High-Resolution Small Bird Flock Monitoring**  
+Manuscript under peer review. An asynchronous slicing pipeline for real-time small-bird detection in high-resolution video.  
+[Code](https://github.com/Kinetic27/ASAP-Bird-Detection)
 
-### Research / Team Projects 🧪
+**[Small-Object Detection Experiments](https://github.com/Kinetic27/SmartMedia-YOLO26-Small-Object-Experiments)**  
+YOLO26-family ablation experiments on small-object detection.
 
-* [SQ-DETR](https://github.com/Kinetic27/SQ-DETR): DETR-style object detection research code related to layer-wise query selection and efficient detection.
-* [ASAP-Bird-Detection](https://github.com/Kinetic27/ASAP-Bird-Detection): asynchronous slicing pipeline for real-time high-resolution small-bird detection.
-* [SmartMedia-YOLO26-Small-Object-Experiments](https://github.com/Kinetic27/SmartMedia-YOLO26-Small-Object-Experiments): small-object detection ablation experiments using YOLO26-family models.
-* [VIA-Safe-Crosswalk](https://github.com/25-p-project-team-6/VIA-Safe-Crosswalk): Android assistive crosswalk guidance app using CameraX, on-device traffic-light detection, TTS, and haptic feedback.
+### Personal Projects
 
-### Publication / Manuscript 📄
+Outside research, I build tools for research workflows, monitoring, and everyday use.
 
-* **Layer-Wise Query Selection to Eliminate Redundant Queries in DETR**  
-  *Applied Sciences*, 2025-07-09. DOI: [10.3390/app15147686](https://doi.org/10.3390/app15147686)  
-  Contributors: Seok-Jin Hong, Chan-Young Choi, Sang-Woong Lee · Co-first author.
-* **Asynchronous Slicing Accelerated Pipeline for Real-time High-Resolution Small Bird Flock Monitoring** — under peer review. Code: [ASAP-Bird-Detection](https://github.com/Kinetic27/ASAP-Bird-Detection)
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[Zotero Translation Reader](https://github.com/Kinetic27/zotero_paper_translate)** | A Zotero plugin for translating research papers while preserving original equations, figures, and tables, with locally saved translations. | TypeScript · Zotero |
+| **[rktop](https://github.com/Kinetic27/rktop)** | A terminal dashboard for monitoring multiple Linux servers over SSH, including CPU, memory, and GPU metrics. | Rust · Ratatui |
+| **[Kinetic PC WOL Monitor](https://github.com/Kinetic27/kinetic-pc-wol-monitor)** | A SmartThings Edge driver for PC status monitoring and Wake-on-LAN. | Lua · SmartThings Edge |
+| **[QR Code Generator](https://github.com/Kinetic27/qr-code-generator)** | A lightweight QR-code generator with unit and end-to-end tests. | TypeScript · React · Playwright |
+
+### Team Project
+
+**[VIA — Safe Crosswalk](https://github.com/25-p-project-team-6/VIA-Safe-Crosswalk)**  
+An Android assistive crosswalk guidance app combining on-device traffic-light detection, speech guidance, and haptic feedback.  
+Kotlin · CameraX · TFLite/LiteRT
+
+### Tools & Technologies
+
+- **Research:** Python · PyTorch · OpenCV · CUDA · TensorRT
+- **Development:** Rust · Kotlin · TypeScript · Lua
+- **Environment:** Linux · Git · SSH
+
+### Contact
+
+- **Email:** kinetic27@gachon.ac.kr / aheui@kakao.com
+- **Blog:** [kinetic27.github.io](https://kinetic27.github.io/)
 
 <details>
 <summary>Online judge, GitHub stats & extras</summary>
@@ -68,11 +80,5 @@ My hands-on experience includes:
 </a>
 
 </details>
-
-### Contacts 📫
-
-* Email: kinetic27@gachon.ac.kr / aheui@kakao.com
-
-[![My Tech Blog Badge](https://img.shields.io/badge/-My%20Tech%20blog-black?style=flat-square&logo=github&link=https://kinetic27.github.io/)](https://kinetic27.github.io/)
 
 ![footer](https://capsule-render.vercel.app/api?type=wave&color=gradient&height=150&section=footer)
