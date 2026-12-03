@@ -77,6 +77,6 @@ Outside research, I build tools for research workflows, monitoring, and everyday
 
 * Email: kinetic27@gachon.ac.kr / aheui@kakao.com
 
-[![My Tech Blog Badge](https://img.shields.io/badge/-My%20Tech%20blog-black?style=flat-square&logo=github&link=https://kinetic27.github.io/)](https://kinetic27.github.io/)
+[![My Tech Blog Badge](https://img.shields.io/badge/-My%20Tech%20blog-black?style=flat-square&logo=github&link=https://kinetic27.moe/)](https://kinetic27.moe/)
 
 ![footer](https://capsule-render.vercel.app/api?type=wave&color=gradient&height=150&section=footer)
