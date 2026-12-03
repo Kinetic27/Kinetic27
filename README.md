@@ -21,13 +21,6 @@ Long Video Understanding · Video-Language Models · Long-Range Temporal Modelin
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 </p>
 
-My hands-on experience includes:
-
-* training and evaluating object detectors with **PyTorch**, **YOLO**, and **DETR-style** architectures
-* optimizing high-resolution / small-object detection pipelines with **OpenCV**, **TensorRT-FP16**, and GPU workflows
-* building Android perception prototypes with **Kotlin**, **CameraX**, **TFLite/LiteRT**, TTS, and haptic feedback
-* running experiments on Linux workstations with Git, SSH, Jupyter, and CUDA-based tooling
-
 ### Research / Team Projects 🧪
 
 * [SQ-DETR](https://github.com/Kinetic27/SQ-DETR): DETR-style object detection research code related to layer-wise query selection and efficient detection.
