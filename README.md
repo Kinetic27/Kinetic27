@@ -8,18 +8,12 @@ Previously, I worked on **efficient object detection** and **real-time high-reso
 
 Long Video Understanding · Video-Language Models · Long-Range Temporal Modeling · Efficient Visual Perception · Multimodal Perception
 
-### Tech Stack 🛠️
+### Publication / Manuscript 📄
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-</p>
+* **Layer-Wise Query Selection to Eliminate Redundant Queries in DETR**  
+  *Applied Sciences*, 2025-07-09. DOI: [10.3390/app15147686](https://doi.org/10.3390/app15147686)  
+  Contributors: Seok-Jin Hong, Chan-Young Choi, Sang-Woong Lee · Co-first author.
+* **Asynchronous Slicing Accelerated Pipeline for Real-time High-Resolution Small Bird Flock Monitoring** — under peer review. Code: [ASAP-Bird-Detection](https://github.com/Kinetic27/ASAP-Bird-Detection)
 
 ### Research / Team Projects 🧪
 
@@ -27,13 +21,6 @@ Long Video Understanding · Video-Language Models · Long-Range Temporal Modelin
 * [ASAP-Bird-Detection](https://github.com/Kinetic27/ASAP-Bird-Detection): asynchronous slicing pipeline for real-time high-resolution small-bird detection.
 * [SmartMedia-YOLO26-Small-Object-Experiments](https://github.com/Kinetic27/SmartMedia-YOLO26-Small-Object-Experiments): small-object detection ablation experiments using YOLO26-family models.
 * [VIA-Safe-Crosswalk](https://github.com/25-p-project-team-6/VIA-Safe-Crosswalk): Android assistive crosswalk guidance app using CameraX, on-device traffic-light detection, TTS, and haptic feedback.
-
-### Publication / Manuscript 📄
-
-* **Layer-Wise Query Selection to Eliminate Redundant Queries in DETR**  
-  *Applied Sciences*, 2025-07-09. DOI: [10.3390/app15147686](https://doi.org/10.3390/app15147686)  
-  Contributors: Seok-Jin Hong, Chan-Young Choi, Sang-Woong Lee · Co-first author.
-* **Asynchronous Slicing Accelerated Pipeline for Real-time High-Resolution Small Bird Flock Monitoring** — under peer review. Code: [ASAP-Bird-Detection](https://github.com/Kinetic27/ASAP-Bird-Detection)
 
 ### Personal Projects
 
@@ -43,6 +30,21 @@ Outside research, I build tools for research workflows, monitoring, and everyday
 * [rktop](https://github.com/Kinetic27/rktop): a terminal dashboard for monitoring multiple Linux servers over SSH, including CPU, memory, and GPU metrics. **Rust · Ratatui**
 * [Kinetic PC WOL Monitor](https://github.com/Kinetic27/kinetic-pc-wol-monitor): a SmartThings Edge driver for PC status monitoring and Wake-on-LAN. **Lua · SmartThings Edge**
 * [QR Code Generator](https://github.com/Kinetic27/qr-code-generator): a lightweight QR-code generator with unit and end-to-end tests. **TypeScript · React · Playwright**
+
+### Tech Stack 🛠️
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+</p>
 
 <details>
 <summary>Online judge, GitHub stats & extras</summary>
