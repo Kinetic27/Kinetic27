@@ -30,6 +30,7 @@ Outside research, I build tools for research workflows, monitoring, and everyday
 * [rktop](https://github.com/Kinetic27/rktop): a terminal dashboard for monitoring multiple Linux servers over SSH, including CPU, memory, and GPU metrics. **Rust · Ratatui**
 * [Kinetic PC WOL Monitor](https://github.com/Kinetic27/kinetic-pc-wol-monitor): a SmartThings Edge driver for PC status monitoring and Wake-on-LAN. **Lua · SmartThings Edge**
 * [QR Code Generator](https://github.com/Kinetic27/qr-code-generator): a lightweight QR-code generator with unit and end-to-end tests. **TypeScript · React · Playwright**
+* [Pingstone](https://github.com/Kinetic27/pingstone): a Minecraft mod that lets teammates mark blocks, track moving targets, and call for help with a customizable eight-way ping wheel. **Java · Forge**
 
 ### Tech Stack 🛠️
 
